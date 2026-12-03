@@ -51,6 +51,27 @@
   </url>
 
   <url>
+    <loc>https://jeffhallstead.com/resources</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://jeffhallstead.com/resources/previously-on-playbook</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://jeffhallstead.com/resources/brand-use-cases-machine</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://jeffhallstead.com/show</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>

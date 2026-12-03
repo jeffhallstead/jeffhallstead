@@ -431,6 +431,15 @@ footer {
   .nav-dropdown-menu a { font-size: 15px; padding: 10px 0; white-space: normal; border-bottom: 1px solid rgba(255,255,255,0.04); }
   .nav-dropdown-menu a:last-child { border-bottom: none; }
 }
+
+/* ── NAV: keep one line on narrow laptops ─── */
+.wordmark, .nav-links a, .nav-dropdown-toggle { white-space: nowrap; }
+@media (min-width: 961px) and (max-width: 1180px) {
+  nav { padding-left: 32px; padding-right: 32px; }
+  .nav-links { gap: 14px; }
+  .nav-links a, .nav-dropdown-toggle { font-size: 12px; }
+  .nav-links a.nav-quiz { padding: 5px 10px; }
+}
 </style>
 </head>
 <body>
@@ -452,6 +461,7 @@ footer {
       <a href="/case-study-sae">SustainAble Exchange</a>
     </div>
   </div>
+    <a href="/resources">Resources</a>
     <a href="/contact">Contact</a>
     <a href="https://blueprint.jeffhallstead.com/" class="nav-quiz">Take the Publisher Test</a>
   </div>

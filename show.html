@@ -1071,6 +1071,15 @@ h1 .h1-sub {
   .shorts-grid { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
   .series-cta { padding: 24px; }
 }
+
+/* ── NAV: keep one line on narrow laptops ─── */
+.wordmark, .nav-links a, .nav-dropdown-toggle { white-space: nowrap; }
+@media (min-width: 961px) and (max-width: 1180px) {
+  nav { padding-left: 32px; padding-right: 32px; }
+  .nav-links { gap: 14px; }
+  .nav-links a, .nav-dropdown-toggle { font-size: 12px; }
+  .nav-links a.nav-quiz { padding: 5px 10px; }
+}
 </style>
 </head>
 <body>
@@ -1092,6 +1101,7 @@ h1 .h1-sub {
       <a href="/case-study-sae">SustainAble Exchange</a>
     </div>
   </div>
+    <a href="/resources">Resources</a>
     <a href="/contact">Contact</a>
     <a href="https://blueprint.jeffhallstead.com/" class="nav-quiz">Take the Publisher Test</a>
   </div>

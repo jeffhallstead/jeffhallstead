@@ -269,15 +269,6 @@ footer { background:var(--bg-deep); border-top:1px solid var(--border-subtle); p
 .subscribe-sent { display:none; font-family:var(--font-ui); font-weight: 600; font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); margin-top:10px; }
 @media(max-width:960px) { .subscribe-band{padding:40px 32px;} .subscribe-band-inner{flex-direction:column;align-items:flex-start;gap:24px;} }
 @media(max-width:600px) { .subscribe-band{padding:36px 24px;} .subscribe-form{flex-direction:column;gap:8px;} .subscribe-form input[type="email"]{border-right:1px solid var(--border-interactive);border-radius:2px;width:100%;} .subscribe-form button{border-radius:2px;} }
-
-/* ── NAV: keep one line on narrow laptops ─── */
-.wordmark, .nav-links a, .nav-dropdown-toggle { white-space: nowrap; }
-@media (min-width: 961px) and (max-width: 1180px) {
-  nav { padding-left: 32px; padding-right: 32px; }
-  .nav-links { gap: 14px; }
-  .nav-links a, .nav-dropdown-toggle { font-size: 12px; }
-  .nav-links a.nav-quiz { padding: 5px 10px; }
-}
 </style>
 </head>
 <body>
@@ -296,13 +287,6 @@ footer { background:var(--bg-deep); border-top:1px solid var(--border-subtle); p
     <div class="nav-dropdown-menu">
       <a href="/case-study-plf">Pour Les Femmes</a>
       <a href="/case-study-sae">SustainAble Exchange</a>
-    </div>
-  </div>
-  <div class="nav-dropdown">
-    <button class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Resources <span class="nav-dropdown-chevron" aria-hidden="true"></span></button>
-    <div class="nav-dropdown-menu">
-      <a href="/brand-shorts-machine">The Brand Shorts Machine</a>
-      <a href="/brand-use-cases">Brand Use Cases</a>
     </div>
   </div>
     <a href="/contact">Contact</a>

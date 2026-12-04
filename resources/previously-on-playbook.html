@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Previously On Playbook: How a Monthly Show and Weekly Shorts Get Made · Jeff Hallstead</title>
-<meta name="description" content="A free guide to how Previously On and its weekly on-camera Shorts are made: story cards, timed scripts, a teleprompter, the monthly recap and every prompt.">
+<title>Run a Weekly Video Series with Claude Code: A Free Playbook · Jeff Hallstead</title>
+<meta name="description" content="A free playbook for starting a branded video series with Claude Code: a monthly show and weekly Shorts, with the project setup, show design, story cards and every prompt.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Jeff Hallstead">
-<meta property="og:title" content="The Previously On Playbook · Jeff Hallstead">
-<meta property="og:description" content="A free guide to how Previously On and its weekly on-camera Shorts are made: story cards, timed scripts, a teleprompter, the monthly recap and every prompt.">
+<meta property="og:title" content="Run a Weekly Video Series with Claude Code · Jeff Hallstead">
+<meta property="og:description" content="A free playbook for starting a branded video series with Claude Code: a monthly show and weekly Shorts, with the project setup, show design, story cards and every prompt.">
 <meta property="og:url" content="https://jeffhallstead.com/resources/previously-on-playbook">
 <meta property="og:image" content="https://jeffhallstead.com/og-preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Previously On Playbook · Jeff Hallstead">
-<meta name="twitter:description" content="A free guide to how Previously On and its weekly on-camera Shorts are made: story cards, timed scripts, a teleprompter, the monthly recap and every prompt.">
+<meta name="twitter:title" content="Run a Weekly Video Series with Claude Code · Jeff Hallstead">
+<meta name="twitter:description" content="A free playbook for starting a branded video series with Claude Code: a monthly show and weekly Shorts, with the project setup, show design, story cards and every prompt.">
 <meta name="twitter:image" content="https://jeffhallstead.com/og-preview.jpg">
 <link rel="canonical" href="https://jeffhallstead.com/resources/previously-on-playbook">
 <style>
@@ -355,6 +355,24 @@ footer { background:var(--bg-deep); border-top:1px solid var(--border-subtle); p
 @media (max-width: 480px) { .resource-card { grid-template-columns:1fr; } .resource-card img { width:100%; max-width:200px; } }
 .inline-cta p { font-size:15px; line-height:1.7; color:var(--text-primary); margin-bottom:16px; }
 @media (max-width: 600px) { .shorts-row { grid-template-columns:1fr 1fr; } .shorts-row a:nth-child(3) { display:none; } }
+
+.guide-cards { display:grid; grid-template-columns:1fr; gap:20px; margin-top:24px; max-width:640px; }
+.guide-card { display:grid; grid-template-columns:200px 1fr; gap:24px; text-decoration:none; color:inherit; border:1px solid var(--border-subtle); background:var(--bg-card); padding:20px; border-radius:2px; transition:border-color 0.2s; }
+.guide-card:hover { border-color:var(--border-bright); }
+.guide-card img { width:200px; aspect-ratio:16/9; object-fit:cover; border-radius:2px; display:block; }
+.guide-card img.tall { width:110px; aspect-ratio:9/16; justify-self:center; }
+.guide-card h3 { font-size:20px; margin-bottom:8px; }
+.guide-card p { font-size:14px; line-height:1.7; color:var(--text-secondary); margin-bottom:12px; }
+.flow { font-family:ui-monospace, Menlo, Consolas, monospace; font-size:13px; line-height:1.8; color:var(--text-secondary); border-left:2px solid var(--accent); padding:4px 0 4px 16px; margin:20px 0; max-width:640px; }
+.next-guide { margin-top:28px; max-width:640px; font-size:15px; line-height:1.7; color:var(--text-secondary); }
+.next-guide a { color:var(--text-primary); text-underline-offset:3px; }
+.body-text code, .key-list code, .step-list code { font-family:ui-monospace, Menlo, Consolas, monospace; font-size:0.88em; color:var(--text-primary); }
+.prompt-block code { white-space:pre-wrap; overflow-wrap:anywhere; }
+.step-list a, .key-list a { color:var(--text-primary); text-underline-offset:3px; }
+.crumb { font-family:var(--font-ui); font-size:12px; letter-spacing:0.05em; color:var(--text-tertiary); margin-bottom:14px; }
+.crumb a { color:var(--text-secondary); text-decoration:none; }
+.crumb a:hover { color:var(--text-primary); }
+@media (max-width: 600px) { .guide-card { grid-template-columns:1fr; } .guide-card img { width:100%; } .guide-card img.tall { width:120px; justify-self:start; } }
 </style>
 </head>
 <body>
@@ -386,19 +404,18 @@ footer { background:var(--bg-deep); border-top:1px solid var(--border-subtle); p
 
 <!-- HERO -->
 <section id="hero" data-screen-label="01 Hero">
-  <div class="eyebrow fade-up">Resources · Free Guide</div>
+  <div class="eyebrow fade-up">Free Guide · The Video Series Playbook</div>
   <hr class="rule fade-up">
-  <h1 class="fade-up" style="transition-delay:0.1s">The Previously On Playbook</h1>
-  <p class="hero-sub fade-up" style="transition-delay:0.15s">How I make Previously On, my monthly show on the business of branded entertainment, and the on-camera Shorts that come out of it every week. The story cards, script format, teleprompter and prompts, so you can run the same system for your brand.</p>
-  <div class="hero-tag fade-up" style="transition-delay:0.2s">Format · Script · Record · Publish</div>
+  <h1 class="fade-up" style="transition-delay:0.1s">Run a weekly video series with Claude Code</h1>
+  <p class="hero-sub fade-up" style="transition-delay:0.15s">A monthly episode and weekly Shorts, from the stories you already have. Claude Code plans, scripts and builds the tools that produce each video; you approve what goes public.</p>
+  <div class="hero-tag fade-up" style="transition-delay:0.2s">For brands with stories to tell and no production team</div>
 </section>
-
 <!-- QUICK FACTS -->
 <div id="proof-strip" data-screen-label="01b Quick Facts">
-  <div class="proof-stat fade-up"><div class="proof-num">2</div><div class="proof-label">Formats: a monthly<br>episode and weekly Shorts</div></div>
-  <div class="proof-stat fade-up" style="transition-delay:0.1s"><div class="proof-num">~110</div><div class="proof-label">Words per Short,<br>40 to 45 seconds</div></div>
-  <div class="proof-stat fade-up" style="transition-delay:0.2s"><div class="proof-num">5</div><div class="proof-label">Copy-paste prompts,<br>plus a story card</div></div>
-  <div class="proof-stat fade-up" style="transition-delay:0.3s"><div class="proof-num">1</div><div class="proof-label">Person on camera,<br>one sitting a week</div></div>
+  <div class="proof-stat fade-up"><div class="proof-num">3</div><div class="proof-label">Steps from an empty<br>folder to a show</div></div>
+  <div class="proof-stat fade-up" style="transition-delay:0.1s"><div class="proof-num">1</div><div class="proof-label">Project folder that<br>holds the whole show</div></div>
+  <div class="proof-stat fade-up" style="transition-delay:0.2s"><div class="proof-num">16 min</div><div class="proof-label">Episode 2, recorded<br>in one take</div></div>
+  <div class="proof-stat fade-up" style="transition-delay:0.3s"><div class="proof-num">~60s</div><div class="proof-label">Each Short, from a<br>200-word script</div></div>
 </div>
 
 <div class="content-wrap">
@@ -407,365 +424,237 @@ footer { background:var(--bg-deep); border-top:1px solid var(--border-subtle); p
   <div class="toc" role="navigation" aria-label="On this page">
     <div class="toc-label">On this page</div>
     <ol>
-      <li><a href="#start">A show beats a pile of posts</a></li>
-      <li><a href="#first">Read this first</a></li>
-      <li><a href="#step-1">1. Design the show</a></li>
-      <li><a href="#step-2">2. Fill in a story card</a></li>
-      <li><a href="#step-3">3. Script each Short</a></li>
-      <li><a href="#step-4">4. Produce</a></li>
-      <li><a href="#step-5">5. Cover and publish</a></li>
-      <li><a href="#step-6">6. The monthly recap</a></li>
-      <li><a href="#weekly-run">The weekly run</a></li>
-      <li><a href="#troubleshooting">Troubleshooting</a></li>
+      <li><a href="#start">The problem</a></li>
+      <li><a href="#guide">Why this playbook</a></li>
+      <li><a href="#plan">The plan</a></li>
+      <li><a href="#first">What you need</a></li>
+      <li><a href="#step-1">1. Set up the project</a></li>
+      <li><a href="#step-2">2. Design the show</a></li>
+      <li><a href="#step-3">3. Fill in a story card</a></li>
+      <li><a href="#guides">4. Make the Shorts, then the episode</a></li>
+      <li><a href="#stakes">What changes when it works</a></li>
       <li><a href="#run-it">Have it run for you</a></li>
     </ol>
   </div>
-
-  <!-- INTRO -->
-  <div class="article-section fade-up" id="start" data-screen-label="02 Intro">
+  <div class="article-section fade-up" id="start" data-screen-label="02 Why brand video stalls">
     <div class="section-intro">
-      <div class="section-label"><span>Start Here</span>A show beats a pile of posts</div>
+      <div class="section-label"><span>The Problem</span>Why brand video stalls</div>
       <div>
-        <h2>A show beats a pile of posts</h2>
-        <p class="body-text">Once a month I publish an episode of <a href="/show">Previously On</a>, my show about the business behind branded entertainment. Every week its stories go out again as on-camera Shorts on YouTube and LinkedIn. All of it comes from research I was already doing for my newsletter.</p>
-        <p class="body-text">The idea underneath the whole guide is simple. A named format that comes back on a schedule gives people a reason to subscribe, and subscribers are an audience you keep. Paid media only rents one.</p>
-        <p class="body-text">Here's what the machine produces. Three recent Shorts from the show:</p>
-        <div class="shorts-row">
+        <h2>You have the stories. Making video every week is the hard part.</h2>
+<p class="body-text">Most brands aren't short of material. There are launches, customers, reviews, behind-the-scenes footage and a founder with opinions. What's missing is a way to turn that into video every week without a production team. So it goes out as a few posts that are gone in a day, or as a campaign that stops when the budget does.</p>
+<p class="body-text">The cost shows up later. Every quarter you pay to reach the same people again, because nothing you published gave them a reason to come back. A named show that returns on a schedule gives them one, and the people who subscribe are an audience you keep.</p>
+<p class="body-text">AI tools promise to help, but most of them hand you a script and leave you with the hard work: the graphics, the edit, the captions, the cover, every week.</p>
+      </div>
+    </div>
+  </div>
+  <div class="article-section fade-up" id="guide" data-screen-label="03 Why this playbook">
+    <div class="section-intro">
+      <div class="section-label"><span>Your Guide</span>Why this playbook</div>
+      <div>
+        <h2>I built this system for my own show first</h2>
+<p class="body-text">I make <a href="/show">Previously On</a>, a show about the business behind branded entertainment, from my desk. Each month there's an episode on YouTube, and each week a Short goes out on YouTube and LinkedIn, all with motion graphics, captions and a designed cover. Claude Code does the production work an editor and a motion designer would usually do. Here's what it produces:</p>
+<div class="shorts-row">
           <a href="https://www.youtube.com/watch?v=rnNz5OKfXAU" target="_blank" rel="noopener"><img src="/assets/thumbnails/rnNz5OKfXAU.jpg" alt="Cover of the Short on brand spending on creator video" loading="lazy"><h3>Brands Will Spend $116B on Creators This Year. The Real Story Is How They Buy Video.</h3></a>
           <a href="https://www.youtube.com/watch?v=zNpMTepG73s" target="_blank" rel="noopener"><img src="/assets/thumbnails/zNpMTepG73s.jpg" alt="Cover of the Short on poppi's founders and jetty" loading="lazy"><h3>poppi&rsquo;s Founders Went to Creators to Launch jetty. The Creators Asked for Equity.</h3></a>
           <a href="https://www.youtube.com/watch?v=kfPufo1Ny3Q" target="_blank" rel="noopener"><img src="/assets/thumbnails/kfPufo1Ny3Q.jpg" alt="Cover of the Short on L'Or&eacute;al skipping the agency" loading="lazy"><h3>L&rsquo;Or&eacute;al Skipped the Agency, and That&rsquo;s Not the Biggest Story</h3></a>
         </div>
-        <p class="body-text" style="margin-top:24px">See the full show on <a href="/show">the Previously On page</a>. Everything that makes it is below. Run it yourself, or <a href="#run-it">have me run it for your brand</a>. For the 15-second case-file Shorts with no host, see <a href="/resources/brand-use-cases-machine">The Brand Use Cases Machine</a>.</p>
+<p class="body-text">The latest full episode is <a href="/show/episode-2-loop-earplugs-cfo-brand-building">Episode 2, on how Loop Earplugs got its CFO to fund brand building</a>.</p>
+<h3>How Claude Code does the work</h3>
+<p class="body-text">Claude Code is Anthropic's coding assistant. It works inside a folder on your computer, from a terminal or the Claude desktop app, and it can write programs there and run them. A chat assistant can draft your script. Claude Code can also build the tools that turn the script into a finished video: the graphics, the edit, the captions and the thumbnail.</p>
+<p class="body-text">Every decision about an episode lives in a text file: the script, the cuts, which graphic appears on which word, how each name is spelled in the captions. Claude Code writes small programs that read those files and produce the pieces. When something needs to change, you edit a line and rebuild, rather than re-editing a timeline by hand.</p>
+<p class="body-text">You won't write the code yourself. You describe what you want in plain language, Claude Code writes and runs it, and you judge the result by watching it. Expect the first build of each tool to take a few sessions of back and forth. After that, an episode is mostly assembly.</p>
+<h3>Three rules hold the system together</h3>
+<p class="body-text"><strong>A person approves everything that goes public.</strong> Claude Code drafts, builds and renders; someone with taste decides.</p>
+<p class="body-text"><strong>Every figure carries its source.</strong> Numbers on screen come from a named source with a date, and the scripts list them for checking before anyone records.</p>
+<p class="body-text"><strong>The cover decides the workflow.</strong> The image people see before they tap does more work than any other element, so nothing goes public before its cover is right.</p>
       </div>
     </div>
   </div>
-
-  <!-- READ THIS FIRST -->
-  <div class="article-section fade-up" id="first" data-screen-label="03 Read This First">
+  <div class="article-section fade-up" id="plan" data-screen-label="04 Three steps">
+    <div class="section-intro">
+      <div class="section-label"><span>The Plan</span>Three steps</div>
+      <div>
+        <h2>Three steps to a show of your own</h2>
+<ol class="step-list"><li><strong>Set up the project and design the show.</strong> One folder, your brand rules, two named formats and a story card. It's all on this page, below.</li><li><strong>Make a Short every week.</strong> One story, a hook that holds people, and a tool that renders it with graphics and captions. <a href="/resources/previously-on-playbook/shorts">Guide 1</a> walks through it.</li><li><strong>Add the monthly episode.</strong> A month of Shorts gives you the stories; <a href="/resources/previously-on-playbook/monthly-show">Guide 2</a> turns them into an episode.</li></ol>
+<p class="body-text">Each step has the prompts to paste into Claude Code, and you can stop after any of them with something you can publish.</p>
+      </div>
+    </div>
+  </div>
+  <div class="article-section fade-up" id="first" data-screen-label="05 What you need">
     <div class="section-intro">
       <div class="section-label"><span>Before You Begin</span>What you need</div>
       <div>
-        <h2>Read this first</h2>
-        <p class="body-text">You'll need six things:</p>
-        <ul class="key-list">
-          <li>A YouTube channel in your brand's name</li>
-          <li>Source material: product launches, customer stories, reviews, behind-the-scenes footage and your founder's point of view</li>
-          <li>One person willing to be on camera, whether that's a founder, someone on the team or a creator partner</li>
-          <li>An AI assistant such as Claude for the planning and scripting prompts below</li>
-          <li>A simple way to record yourself: a camera or phone, a microphone and a teleprompter (Step 4 shows how to build one)</li>
-          <li>Music licensed for commercial use</li>
-        </ul>
-        <h3>Two rules hold the system together</h3>
-        <p class="body-text"><strong>A person approves everything that goes public.</strong> The machine drafts and assembles; someone with taste decides.</p>
-        <p class="body-text"><strong>The cover decides the workflow.</strong> On Shorts, the image people see before they tap does more work than any other element. Any shortcut that weakens the cover isn't worth taking.</p>
+        <h2>What you need</h2>
+<ul class="key-list"><li>Claude Code, which comes with a paid Claude plan or an Anthropic API account</li><li>A computer with room for video files. I use a Mac; one step in the Shorts guide (cutting the presenter out of the background) is easiest on a Mac, and the rest works anywhere</li><li>A camera, a microphone and OBS Studio (free) to record</li><li>DaVinci Resolve, the free version, to assemble and render the monthly episode. The Shorts don't need a video editor at all</li><li>One person willing to be on camera, whether that's a founder, someone on the team or a creator partner</li><li>Source material: product launches, customer stories, reviews, behind-the-scenes footage, your founder's point of view, or research you already do</li><li>A YouTube channel in your brand's name, and a LinkedIn page or profile for the Shorts</li><li>Music licensed for commercial use</li></ul>
+<p class="body-text">Claude Code installs the rest as you go: Python, ffmpeg for video, and Whisper for transcribing recordings on your own computer. It asks before it installs anything.</p>
       </div>
     </div>
   </div>
-
-  <!-- STEP 1 -->
-  <div class="article-section fade-up" id="step-1" data-screen-label="04 Step 1">
+  <div class="article-section fade-up" id="step-1" data-screen-label="06 Set up the project">
     <div class="section-intro">
-      <div class="section-label"><span>Step 01</span>Design the show</div>
+      <div class="section-label"><span>Step 01</span>Set up the project</div>
+      <div>
+        <h2>Set up the project</h2>
+<p class="body-text">Everything for the show lives in one folder: scripts, footage, logos, the tools Claude Code builds and the finished files. In that folder sits a file called <code>CLAUDE.md</code>, which Claude Code reads at the start of every session. It's where your brand rules go, so you never have to repeat them, and every graphic and script starts from the same fonts, colours and voice.</p>
+<p class="body-text">Make an empty folder, open Claude Code in it, and paste this:</p>
+<div class="prompt-block">
+  <div class="prompt-head"><span>Prompt · Claude Code</span><button class="copy-btn" type="button">copy</button></div>
+<pre><code>I'm starting a video series for my brand, and this folder will hold
+everything for it. Set it up:
+
+1. Create these folders: scripts/, sources/, footage/, assets/images/,
+   assets/logos/, episodes/, tools/ and output/.
+2. Make the folder a git repository, so any change can be undone.
+3. Write a CLAUDE.md that you'll read at the start of every session.
+   Include:
+   - The brand: [name, category, one-sentence description]
+   - The audience: [who buys from us and what they care about]
+   - The look: fonts [headline font, body font], colours [hex values],
+     and where the logo file is
+   - The voice: [tone, words we never use, how we address viewers]
+   - Rules: every number on screen carries its source and date; images
+     come from our own assets or the subject brand's own assets; nothing
+     is published until I've approved it
+   - The show: leave this section empty until we design it
+4. Check whether Python 3 and ffmpeg are installed, and install what's
+   missing after asking me.
+
+Explain each step in plain language as you go.</code></pre>
+</div>
+<p class="body-text">Read the <code>CLAUDE.md</code> it writes and correct anything that isn't how your brand speaks or looks. You'll add to it as the show takes shape.</p>
+      </div>
+    </div>
+  </div>
+  <div class="article-section fade-up" id="step-2" data-screen-label="07 Design the show">
+    <div class="section-intro">
+      <div class="section-label"><span>Step 02</span>Design the show</div>
       <div>
         <h2>Design the show</h2>
-        <p class="body-text">Start with two formats, and give each a name. The first is a weekly series: several Shorts a week, each built around one story, product or customer moment. The second is a monthly episode that ties the month together and gives new viewers a way in. Mine is Previously On.</p>
-        <p class="body-text">A name matters more than it seems. It tells viewers what to expect from the next episode, which is the whole point of a show. Paste this prompt into your assistant and fill in the brackets.</p>
-        <div class="prompt-block">
-          <div class="prompt-head"><span>Prompt</span><button class="copy-btn" type="button">copy</button></div>
-<pre><code>You are a showrunner for a brand's YouTube Shorts channel.
-Brand: [name, category, one-sentence description]
-Audience: [who buys from us and what they care about]
-Material we have: [launches, customer stories, reviews, footage, founder POV]
+<p class="body-text">Start with two formats, and give each a name. The first is a monthly episode of 10 to 20 minutes that covers several stories and gives new viewers a way in. Mine is Previously On, in six parts: a cold open, four recurring segments (three brand activations, who's commissioning, who's building, and a breakdown of one brand's decision) and a close. The second is a weekly Short of about a minute, built around one story.</p>
+<p class="body-text">A name matters more than it seems. It tells viewers what to expect from the next episode, which is the whole point of a show. So does a set of recurring graphics: a story card, a big number, a pull quote, a bumper between segments. Viewers learn them, and they make each episode faster to build.</p>
+<div class="prompt-block">
+  <div class="prompt-head"><span>Prompt · Claude Code</span><button class="copy-btn" type="button">copy</button></div>
+<pre><code>Read CLAUDE.md. Then act as a showrunner and design a video series for
+this brand.
+
+Material we have: [launches, customer stories, reviews, footage,
+founder POV, research we already do]
 Who is on camera: [name and role]
 
-Design two recurring formats for this channel:
-1. A weekly Shorts series (3-5 episodes a week)
-2. A monthly episode, with a recap Short that promotes it
+Design two recurring formats:
+1. A monthly episode, 10-20 minutes, in segments
+2. A weekly Short, about 60 seconds, about one story
 
-For each, give: a name, a one-line promise to the viewer, the repeatable
-structure of an episode, which of our material feeds it, and three example
-episode ideas. Avoid generic names. Each format should be something only
-this brand could make.</code></pre>
-        </div>
+For each, give: a name, a one-line promise to the viewer, the
+repeatable structure (segments for the episode; beats for the Short),
+which of our material feeds it, and three example episode ideas.
+Then list the recurring graphics the episode needs (for example a story
+card, a big number with its source, a pull quote, a bumper between
+segments, an end card) and what each one shows.
+
+Avoid generic names. Each format should be something only this brand
+could make. Give me three name options for each, then wait for me to
+choose before you add the result to CLAUDE.md.</code></pre>
+</div>
+<p class="body-text">Choose the names yourself. When you have, ask Claude Code to write the formats into the show section of <code>CLAUDE.md</code>.</p>
       </div>
     </div>
   </div>
-
-  <!-- STEP 2 -->
-  <div class="article-section fade-up" id="step-2" data-screen-label="05 Step 2">
+  <div class="article-section fade-up" id="step-3" data-screen-label="08 Fill in a story card">
     <div class="section-intro">
-      <div class="section-label"><span>Step 02</span>Fill in a story card</div>
+      <div class="section-label"><span>Step 03</span>Fill in a story card</div>
       <div>
         <h2>Fill in a story card</h2>
-        <p class="body-text">Every episode starts from material you already have, so nothing is written from a blank page. Once a week, gather what launched, what customers said, what the team shot and what the founder is thinking about. Mine comes from the research behind my newsletter; yours might come from a product calendar, a review feed and a shared folder of footage.</p>
-        <p class="body-text">Then pick one story per Short and fill in a card for it before anyone writes a script. These are the fields I fill in for every Short I make:</p>
-        <div class="prompt-block">
-          <div class="prompt-head"><span>Template · Story card</span><button class="copy-btn" type="button">copy</button></div>
+<p class="body-text">Every episode and every Short starts from material you already have, so nothing is written from a blank page. Once a week, put what you've gathered into the <code>sources/</code> folder: links, notes, transcripts, press releases, screenshots. Mine comes from the research behind my newsletter; yours might come from a product calendar, a review feed and a shared folder of footage.</p>
+<p class="body-text">Then pick one story per Short, and fill in a card for it before anyone writes a script. These are the fields I fill in:</p>
+<div class="prompt-block">
+  <div class="prompt-head"><span>Template · Story card</span><button class="copy-btn" type="button">copy</button></div>
 <pre><code>Working title:
-Platforms and format: YouTube Shorts + LinkedIn, vertical 9:16
-Length: ~110 words, ~40-45 seconds
-Story: [what happened, who did it, where, and when]
+Format: [weekly Short / segment of the monthly episode]
+Story: [what happened, who did it, where and when]
+Protagonist and tension: [one person or brand, and the problem they faced]
 Source: [publication or internal source, with date]
 Why this story: [why your audience will recognize it as theirs]
 The numbers: [each figure, with its source and the date it was true]
-Framework: [three words that explain why it worked]
-Call to action: [the one thing viewers should do, e.g. comment a keyword]
+Hook: [a belief your audience holds, and the fact that turns it]
+Pictures: [the brand's own photos, footage or product shots, with credits]
+Call to action: [the one thing viewers should do next]
 Backup story: [the card you'll use if this one falls through]
 Not yet verified: [anything you still need to confirm]</code></pre>
-        </div>
-        <p class="body-text">The three-word framework matters most. Mine have included Stakes / Cast / Airtime and Short / Cast / Story. Reusing the same device across episodes makes the show recognizable. To build cards from a week's material, paste this into your assistant:</p>
-        <div class="prompt-block">
-          <div class="prompt-head"><span>Prompt</span><button class="copy-btn" type="button">copy</button></div>
-<pre><code>Below is this week's raw material for our Shorts channel.
-Our formats: [paste the two formats from Step 1]
-Our audience: [who they are]
+</div>
+<p class="body-text">To build cards from a week's material, ask Claude Code to read the folder:</p>
+<div class="prompt-block">
+  <div class="prompt-head"><span>Prompt · Claude Code</span><button class="copy-btn" type="button">copy</button></div>
+<pre><code>Read CLAUDE.md, then everything in sources/ added this week.
 
-Pick the 3-5 strongest stories for this week's series. For each one,
-fill in this story card: [paste the template]
+Pick the three strongest stories for this week's Short and fill in a
+story card for each, using this template: [paste the template]
 
 Rules:
 - Every number needs a source and the date it was true. Never estimate.
 - "Why this story" must say why our audience would see it as theirs.
-- Propose a three-word framework that explains why it worked.
+- One protagonist and one tension per story.
+- Write two or three hook options per card. Each opens on a belief our
+  audience holds and turns it within the first two or three seconds,
+  without casting doubt on a fact that's true.
 - List anything the material doesn't confirm under "Not yet verified."
 - Skip anything that only works as an announcement. If nothing this
   week is strong enough, say so.
 
-Material:
-[paste]</code></pre>
-        </div>
-        <p class="body-text">You choose which cards become episodes. The assistant ranks; you decide.</p>
+Save each card as scripts/cards/[date]-[slug].md and rank them.</code></pre>
+</div>
+<p class="body-text">You choose which cards become episodes. Claude Code ranks; you decide.</p>
       </div>
     </div>
   </div>
-
-  <!-- STEP 3 -->
-  <div class="article-section fade-up" id="step-3" data-screen-label="06 Step 3">
+  <div class="article-section fade-up" id="guides" data-screen-label="09 Make the Shorts, then the episode">
     <div class="section-intro">
-      <div class="section-label"><span>Step 03</span>Script each Short</div>
+      <div class="section-label"><span>Step 04</span>Make the Shorts, then the episode</div>
       <div>
-        <h2>Script each Short</h2>
-        <p class="body-text">I write every script as a timed table, so the edit is planned before the camera is on. Mine run about 110 words, which lands at 40 to 45 seconds. Every row carries four things: the time, the line, the layout and what's on screen.</p>
-        <h3>Four layouts are enough</h3>
-        <div class="table-wrap">
-          <table class="guide-table">
-            <thead><tr><th>Layout</th><th>What it looks like</th><th>Use it for</th></tr></thead>
-            <tbody>
-              <tr><td>A</td><td>The host, full frame</td><td>The hook, the framework, the call to action</td></tr>
-              <tr><td>B</td><td>Full-bleed footage with a big headline</td><td>The story itself and its biggest number</td></tr>
-              <tr><td>C</td><td>Split screen: header and cards on top, host cut out below</td><td>Lists, comparisons, the cast, the price</td></tr>
-              <tr><td>D</td><td>A full-screen screenshot</td><td>Proof: an article, a post, your newsletter</td></tr>
-            </tbody>
-          </table>
+        <h2>Make the Shorts, then the episode</h2>
+<p class="body-text">From here the two formats split. Each guide walks through one of them from script to published video, with the prompts that build each tool. Start with the Shorts. They're quicker to make, they teach you the hook and the script format, and a month of them gives you the stories for your first episode.</p>
+<div class="guide-cards">
+          <a class="guide-card" href="/resources/previously-on-playbook/shorts">
+            <img class="tall" src="/assets/thumbnails/zNpMTepG73s.jpg" alt="Cover of a Previously On Short" loading="lazy">
+            <div>
+              <div class="resource-kicker">Guide 1 · The weekly Short</div>
+              <h3>Make Weekly Shorts with Claude Code</h3>
+              <p>For brands whose video gets scrolled past or never gets made. A hook settled before recording, a preview before anyone is on camera, and a tool that renders a finished vertical video with graphics, captions and music. No video editor needed.</p>
+              <span class="resource-link">Read the guide →</span>
+            </div>
+          </a>
+          <a class="guide-card" href="/resources/previously-on-playbook/monthly-show">
+            <img src="/assets/thumbnails/MknVtfv9118.jpg" alt="Thumbnail of Previously On Episode 2" loading="lazy">
+            <div>
+              <div class="resource-kicker">Guide 2 · The monthly episode</div>
+              <h3>Make a Monthly Show with Claude Code</h3>
+              <p>For when you want an episode that gives new viewers a way in, without days in an editor. A graphics package built in code, an edit written from the recording's transcript, and DaVinci Resolve to assemble and render.</p>
+              <span class="resource-link">Read the guide →</span>
+            </div>
+          </a>
         </div>
-        <p class="body-text" style="margin-top:20px">On-screen headlines follow one style: a small lowercase italic lead-in and a large condensed keyword in capitals, like <em>you need a</em> SLOT. Captions run word by word in small white type, centered.</p>
-        <h3>Here's a real one</h3>
-        <p class="body-text">The first beats of my Short on Laura Geller Beauty sponsoring <em>We Are MICE</em>, a creator comedy series:</p>
-        <div class="table-wrap">
-          <table class="guide-table">
-            <thead><tr><th>Time</th><th>Voiceover</th><th>Layout</th><th>On screen</th></tr></thead>
-            <tbody>
-              <tr><td>0&ndash;3s</td><td>&ldquo;Branded entertainment is only for giant brands. Or is it?&rdquo;</td><td>A, headline at &ldquo;Or is it?&rdquo;</td><td><em>only for</em> GIANTS?</td></tr>
-              <tr><td>3&ndash;8s</td><td>&ldquo;Laura Geller Beauty just sponsored a six-episode comedy series. Each episode, ninety seconds.&rdquo;</td><td>B</td><td>Episode footage, 6 &times; 90s</td></tr>
-              <tr><td>12&ndash;15s</td><td>&ldquo;One point three million Instagram views so far.&rdquo;</td><td>B</td><td>1.3M counts up</td></tr>
-              <tr><td>15&ndash;25s</td><td>&ldquo;Short: ninety seconds fits the feed. Cast: the lead&rsquo;s a beauty creator, so her audience comes with her. Story: the product&rsquo;s in the plot, not an ad break.&rdquo;</td><td>A to C</td><td>Framework card: SHORT / CAST / STORY</td></tr>
-              <tr><td>40&ndash;44s</td><td>&ldquo;Comment SERIES and I&rsquo;ll send you the link.&rdquo;</td><td>A</td><td><em>comment</em> SERIES</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="body-text" style="margin-top:20px">The shape repeats: a belief your audience holds, turned into a question; the story; the number; the framework; one line on what it means for them; the call to action.</p>
-        <div class="prompt-block">
-          <div class="prompt-head"><span>Prompt</span><button class="copy-btn" type="button">copy</button></div>
-<pre><code>Write a script for one YouTube Short from this story card:
-[paste the card from Step 2]
-On camera: [name], speaking directly to the viewer.
-Layouts: A = host full frame; B = full-bleed footage with a big headline;
-C = split screen, cards on top and host below; D = full-screen screenshot.
-
-Return a table with columns Time | Voiceover | Layout | On screen.
-1. 0-3s: open with a belief our audience holds, then turn it into a
-   question ("...Or is it?"). Layout A.
-2. Tell the story through its most specific facts and one number.
-3. Say the three-word framework, one short line per word, with a
-   framework card on screen.
-4. One line on what this means for a brand like ours.
-5. End on the call to action from the card.
-
-Rules: about 110 words, 40-45 seconds, plain spoken language,
-contractions, no hype words. Use only facts on the card. Headlines are a
-lowercase lead-in plus one keyword in capitals.
-
-After the table, give the voiceover alone as paragraphs for the
-teleprompter, then a "Before recording" checklist of every claim that
-needs checking.</code></pre>
-        </div>
-        <h3>Check it before you record</h3>
-        <p class="body-text">Every script of mine ends with this checklist, and nothing gets recorded until each box is ticked.</p>
-        <ul class="key-list">
-          <li>Every number on screen has a source, and you've rechecked counts that grow, like views, on the day you post.</li>
-          <li>Say rounded numbers aloud (&ldquo;twelve million&rdquo;). Show the exact figure only when the source is on screen.</li>
-          <li>Label what a number is. An industry price range isn&rsquo;t what a particular brand paid.</li>
-          <li>Footage is short clips or screenshots with your commentary over them. Comment on the work; don&rsquo;t repost it.</li>
-          <li>The call to action promises only what you deliver, and someone is ready to answer the keyword comments.</li>
-          <li>Anything still under &ldquo;Not yet verified&rdquo; is confirmed or cut.</li>
-        </ul>
-        <p class="body-text">Then read the script aloud. If it doesn&rsquo;t sound like your on-camera person talking, rewrite it until it does.</p>
       </div>
     </div>
   </div>
-
-  <!-- STEP 4 -->
-  <div class="article-section fade-up" id="step-4" data-screen-label="07 Step 4">
+  <div class="article-section fade-up" id="stakes" data-screen-label="10 What changes when it works">
     <div class="section-intro">
-      <div class="section-label"><span>Step 04</span>Produce</div>
+      <div class="section-label"><span>What's At Stake</span>What changes when it works</div>
       <div>
-        <h2>Produce</h2>
-        <p class="body-text">Production is where most brands stall, so make it as repetitive as possible.</p>
-        <ul class="key-list">
-          <li><span><strong>Batch the on-camera work.</strong> Record a week of segments in one sitting. I record mine in OBS at my desk; a phone and a window work too.</span></li>
-          <li><span><strong>Build one reusable template.</strong> In any editor you already use, such as CapCut, Canva or Premiere, make a vertical 1080 × 1920 project with your fixed pieces in place: an opening title card, one caption style, a lower third for the speaker's name and an end card pointing to the series playlist. Each new episode means swapping in footage and text, never designing from scratch.</span></li>
-          <li><span><strong>Read from a teleprompter.</strong> For the on-camera Shorts, I record from a simple teleprompter page that shows one beat at a time, with its on-screen cue above the line and a timer against the target length. It&rsquo;s a single web page an assistant can build in minutes with the prompt below.</span></li>
-          <li><span><strong>Caption everything.</strong> Many people watch with the sound off, so burned-in captions in your template's style come standard on every episode.</span></li>
-          <li><span><strong>Settle the music once.</strong> Choose a short list of tracks you have the rights to and rotate through them. Picking a track per video wastes time and makes the channel sound uneven.</span></li>
-        </ul>
-        <p class="body-text">The more an episode is assembly rather than invention, the more of it a tool can do, and the more of your time goes to the parts only a person can do.</p>
-        <div class="prompt-block">
-          <div class="prompt-head"><span>Prompt · Build a teleprompter</span><button class="copy-btn" type="button">copy</button></div>
-<pre><code>Build a single self-contained HTML teleprompter page for recording a
-short video. Put the script in a list of beats at the top of the code,
-each with: time range, layout label, on-screen cue and voiceover text.
-Also set a target length in seconds.
-
-Show the voiceover large and centered, scrolling upward, with each
-beat's on-screen cue in small capitals above its line and a marker for
-the reading line. Show a bar with a running timer against the target.
-
-Keyboard controls: Space start/pause, Up/Down speed, Left/Right jump
-between beats, +/- text size, M mirror (for a beam-splitter
-teleprompter), C show/hide cues, R restart, F fullscreen, H hide the
-bar. Remember speed and size between sessions.
-
-Script:
-[paste the table from Step 3]</code></pre>
-        </div>
-        <div class="inline-cta">
-          <p>This is the step where most brands decide they'd rather not do it themselves. If that's you, I can set up the template and run production for your channel.</p>
-          <a href="#run-it" class="btn">see how that works</a>
-        </div>
+        <h2>What changes when it works</h2>
+<p class="body-text">Without a format, video stays a pile of one-off posts. Each starts from a blank page, takes someone's afternoon, and is forgotten by the end of the week. Viewers have nothing to follow, so next quarter you pay to reach them again.</p>
+<p class="body-text">With one, every week has a story card, a script and a slot to record. Episodes look like they belong together because the same tools draw them. Viewers learn what to expect and subscribe for the next one, and the launches, customers and research you already have become an audience your brand keeps.</p>
+<p class="body-text"><a href="/resources/previously-on-playbook/shorts">Start with Guide 1: Make Weekly Shorts with Claude Code →</a></p>
       </div>
     </div>
   </div>
-
-  <!-- STEP 5 -->
-  <div class="article-section fade-up" id="step-5" data-screen-label="08 Step 5">
-    <div class="section-intro">
-      <div class="section-label"><span>Step 05</span>Set the cover and publish</div>
-      <div>
-        <h2>Set the cover and publish</h2>
-        <p class="body-text">This is the step I protect most, and the order matters.</p>
-        <ol class="step-list">
-          <li><strong>Upload as unlisted.</strong> In YouTube Studio or your scheduling tool, set visibility to Unlisted before you upload, and make that the default. Add the title, the description and the series playlist in the same screen.</li>
-          <li><strong>Set a designed cover.</strong> Open the Short's details in YouTube Studio and upload a designed image, never the plain text cover the platform can generate. Mine follow one template: the host in frame, a small kicker line, and a two- or three-line serif headline with the key words underlined in red. One look across every episode makes the channel page read as a show.</li>
-          <li><strong>Check it in the feed view.</strong> Look at the cover at phone size next to your other episodes. If it doesn't stand out, change it.</li>
-          <li><strong>Make it public.</strong> Only now does the Short go live, into its series playlist.</li>
-        </ol>
-        <p class="body-text">In my experience, scheduling tools are fast but unreliable at setting a Short's cover, so the unlisted step is what keeps speed from costing you the view.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- STEP 6 -->
-  <div class="article-section fade-up" id="step-6" data-screen-label="09 Step 6">
-    <div class="section-intro">
-      <div class="section-label"><span>Step 06</span>Cut a recap for the monthly episode</div>
-      <div>
-        <h2>Cut a recap for the monthly episode</h2>
-        <p class="body-text">Each monthly episode of Previously On gets its own recap Short, and that recap is the door most new viewers walk through. Mine targets 55 seconds: a one-line hook, three moves from the month at about ten seconds each, and a close that points to the full episode.</p>
-        <p class="body-text">Write two closes, one per platform. On YouTube the close points to the full episode and asks for a subscribe. On LinkedIn, where the episode isn&rsquo;t the destination, it asks for a follow.</p>
-        <div class="prompt-block">
-          <div class="prompt-head"><span>Prompt</span><button class="copy-btn" type="button">copy</button></div>
-<pre><code>Here are the stories covered in this month's episode of [show name],
-with the key fact and source for each:
-[paste]
-
-Write a 55-second recap Short as a table: Time | Label | On screen |
-Voiceover.
-1. 0-4s: hook. "[show name], episode [N]" on screen, and one line on
-   what the month's stories have in common.
-2. Three moves, about 10 seconds each. Name who did what, give one
-   number, and say why it matters. Note the on-screen card for each.
-3. Two closes, each after a 2-second pause:
-   - YouTube: what the show covers, "the full episode is linked below,"
-     and a request to subscribe.
-   - LinkedIn: what the show covers and a request to follow.
-
-Rules: spoken plainly by [name] on camera; use only the facts given;
-attribute claims to whoever made them.</code></pre>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- WEEKLY RUN -->
-  <div class="article-section fade-up" id="weekly-run" data-screen-label="10 Weekly Run">
-    <div class="section-intro">
-      <div class="section-label"><span>Schedule</span>The weekly run</div>
-      <div>
-        <h2>The weekly run</h2>
-        <p class="body-text">Here's one way to lay out the week. Shift the days to fit your team; what matters is that every step has a slot.</p>
-        <div class="table-wrap">
-          <table class="guide-table">
-            <thead><tr><th>Day</th><th>Step</th><th>Who</th></tr></thead>
-            <tbody>
-              <tr><td>Monday</td><td>Gather material, fill in story cards, pick this week's stories</td><td>Assistant drafts, person picks</td></tr>
-              <tr><td>Tuesday</td><td>Script the episodes, run the checklist, read them aloud</td><td>Assistant drafts, person edits</td></tr>
-              <tr><td>Wednesday</td><td>Record all on-camera segments in one sitting</td><td>Person</td></tr>
-              <tr><td>Thursday</td><td>Assemble episodes and upload as unlisted</td><td>Tool</td></tr>
-              <tr><td>Friday</td><td>Set covers, check them in the feed view, publish</td><td>Person</td></tr>
-              <tr><td>Last week of the month</td><td>Script and record the recap for the monthly episode</td><td>Assistant drafts, person records</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TROUBLESHOOTING -->
-  <div class="article-section fade-up" id="troubleshooting" data-screen-label="11 Troubleshooting">
-    <div class="section-intro">
-      <div class="section-label"><span>Fixes</span>Troubleshooting</div>
-      <div>
-        <h2>Troubleshooting</h2>
-        <div class="table-wrap">
-          <table class="guide-table">
-            <thead><tr><th>Problem</th><th>Likely cause</th><th>Fix</th></tr></thead>
-            <tbody>
-              <tr><td>Episodes feel like ads</td><td>The stories are announcements rather than stories</td><td>Lead with a customer, a number or a moment, and keep the product in the background</td></tr>
-              <tr><td>Scripts sound written, not spoken</td><td>Nobody read them aloud</td><td>Read each one aloud and cut whatever trips your tongue</td></tr>
-              <tr><td>A Short went public with the wrong cover</td><td>It skipped the unlisted step</td><td>Make unlisted the default in your posting tool</td></tr>
-              <tr><td>A number changed after you recorded</td><td>View counts were captured once and never rechecked</td><td>Say rounded numbers aloud and recheck the exact figure on the day you post</td></tr>
-              <tr><td>The week keeps slipping</td><td>On-camera work is scattered across days</td><td>Batch every recording into one sitting</td></tr>
-              <tr><td>The channel sounds inconsistent</td><td>Music is chosen per video</td><td>Settle a short list of licensed tracks and rotate</td></tr>
-              <tr><td>Nobody knows what the show is</td><td>The formats have no names</td><td>Go back to Step 1 and name them</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- RUN IT FOR YOU -->
-  <div class="article-section fade-up" id="run-it" data-screen-label="12 Run It For You">
+  <div class="article-section fade-up" id="run-it" data-screen-label="11 Want this run for your brand?">
     <div class="section-intro">
       <div class="section-label"><span>Work With Me</span>Want this run for your brand?</div>
       <div>
         <h2>Want this run for your brand?</h2>
-        <p class="body-text">Everything above works if someone on your team owns it every week. If no one has the time, I can run it for you.</p>
-        <ul class="key-list">
-          <li><span><strong>Launch.</strong> I set up the channel, design and name both formats, build the cover system and produce the first month of episodes.</span></li>
-          <li><span><strong>Series.</strong> Each month I produce the Shorts and the monthly episode, handle posting and review what worked with you.</span></li>
-          <li><span><strong>Handoff.</strong> When you're ready, I build your team its own version of the production tool and train them to run the show.</span></li>
-        </ul>
+<p class="body-text">The system works when someone owns it every week. If that person doesn't exist on your team yet, the show is the first thing to slip, and the audience you were building drifts back to your competitors' feeds. I can build it and run it for you until your team is ready to take it over.</p>
+<ul class="key-list"><li><span><strong>Launch.</strong> I design and name the show with you, build the graphics package and the production tools in your brand, and produce the first month of episodes and Shorts.</span></li><li><span><strong>Series.</strong> Each month I produce the episode and the weekly Shorts, handle posting and review what worked with you.</span></li><li><span><strong>Handoff.</strong> When you're ready, your team takes over the project folder, tools and all, and I train them to run the show.</span></li></ul>
+<p class="body-text">You end up with a show your audience follows and a team that can make it. <a href="/contact">Start a conversation</a> about your brand.</p>
       </div>
     </div>
   </div>
@@ -774,7 +663,7 @@ attribute claims to whoever made them.</code></pre>
 
 <!-- CTA -->
 <div class="cta-band fade-up" data-screen-label="13 CTA">
-  <h2>Have the material but no show to put it in?</h2>
+  <h2>Have the stories but no show to put them in?</h2>
   <a href="/contact" class="btn">start a conversation</a>
 </div>
 
@@ -783,7 +672,7 @@ attribute claims to whoever made them.</code></pre>
   <div class="subscribe-band-inner">
     <div>
       <div class="subscribe-pub-name">The Branded Entertainment Brief</div>
-      <p class="subscribe-tagline">Get new prompts and templates for the Previously On Playbook as I add them, plus the weekly Brief that every episode starts from.</p>
+      <p class="subscribe-tagline">Get new prompts and tools for the Video Series Playbook as I add them, plus the weekly Brief that every episode starts from.</p>
     </div>
     <div>
       <form class="subscribe-form">

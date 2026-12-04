@@ -154,6 +154,18 @@ console.log('\nPRESERVED BEEHIIV BEHAVIOUR\n');
   check('activation-index -> utm_medium lead_magnet', sent.utm_medium === 'lead_magnet', sent);
   check('activation-index -> referring_site preserved', sent.referring_site === 'activation-index.jeffhallstead.com', sent);
 }
+{
+  const r = await run({ body: { ...good, page: '/resources/previously-on-playbook.html', source: 'resource-gate' } });
+  const sent = r.calls.beehiiv[0] || {};
+  check('resource-gate -> utm_source jeffhallstead.com', sent.utm_source === 'jeffhallstead.com', sent);
+  check('resource-gate -> utm_medium lead_magnet', sent.utm_medium === 'lead_magnet', sent);
+  check('resource-gate -> referring_site is the guide path', sent.referring_site === '/resources/previously-on-playbook.html', sent);
+}
+{
+  const r = await run({ body: { ...good, source: 'toString' } });
+  const sent = r.calls.beehiiv[0] || {};
+  check('unknown/prototype source -> default tagging', sent.utm_medium === 'footer_subscribe', sent);
+}
 
 console.log('\nRATE LIMIT CONFIG\n');
 check('rateLimit exported', !!config?.rateLimit, config);

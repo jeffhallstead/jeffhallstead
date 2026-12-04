@@ -29,8 +29,15 @@ const CORS = {
 };
 
 // Where a signup came from. The footer band on this site sends no source and
-// keeps its original tagging. The Activation Index wall sends its own.
+// keeps its original tagging. The Activation Index wall sends its own. The
+// email gate on the /resources guides sends 'resource-gate'; its
+// referring_site is left null so it falls back to the guide's own path.
 const SOURCES = {
+  'resource-gate': {
+    utm_source: 'jeffhallstead.com',
+    utm_medium: 'lead_magnet',
+    referring_site: null,
+  },
   'activation-index': {
     utm_source: 'activation-index',
     utm_medium: 'lead_magnet',
@@ -122,9 +129,13 @@ export default async function handler(request, context) {
   }
 
   const email = (body.email || '').trim();
-  const source = SOURCES[body.source] || {
-    ...DEFAULT_SOURCE,
-    referring_site: body.page || DEFAULT_SOURCE.referring_site,
+  const known = Object.prototype.hasOwnProperty.call(SOURCES, body.source)
+    ? SOURCES[body.source] : null;
+  const base = known || DEFAULT_SOURCE;
+  const source = {
+    ...base,
+    referring_site: (known && known.referring_site)
+      || body.page || DEFAULT_SOURCE.referring_site,
   };
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return json(400, { error: 'Please enter a valid email address.' });

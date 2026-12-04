@@ -184,6 +184,9 @@
       turnstileToken: token
     };
     payload[HONEYPOT_NAME] = rec.honeypot ? rec.honeypot.value : '';
+    /* A form can tag where its signups came from (data-source="resource-gate").
+     * The function only honours names on its own allow-list. */
+    if (rec.form.getAttribute('data-source')) payload.source = rec.form.getAttribute('data-source');
 
     return fetch(ENDPOINT, {
       method: 'POST',
@@ -219,6 +222,11 @@
           : 'Check your inbox to confirm →', false);
         rec.form.style.display = 'none';
         if (rec.slot) rec.slot.style.display = 'none';
+        /* Lets other scripts react to a confirmed signup (the resource gate
+         * listens for this to unlock the guide). */
+        try {
+          rec.form.dispatchEvent(new CustomEvent('subscribe:success', { bubbles: true, detail: data }));
+        } catch (ignore) {}
       })
       .catch(function (err) {
         rec.busy = false;

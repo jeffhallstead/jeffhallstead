@@ -39,3 +39,7 @@
 /case-study-sustainable-exchange      /case-study-sae   301
 /conta                                /contact          301
 /page/*                               /                 301
+
+# Old comparison-page URLs. The page now lives at /fractional-cmo-vs-agency.
+/fractional-cco-vs-agency             /fractional-cmo-vs-agency  301
+/fractional-cco-vs-agency.html        /fractional-cmo-vs-agency  301

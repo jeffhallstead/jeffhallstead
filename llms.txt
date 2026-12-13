@@ -2,12 +2,12 @@
 
 > Jeff Hallstead (Momentive Ventures) helps brand and marketing leaders operate like media companies: original programming, distribution, and the measurement to prove it works, so a brand builds an audience it owns instead of renting one through ads. He has worked inside the media business (Warner Bros, Disney, Paramount, Comcast/NBCU, Amazon Studios) and built the content function on the brand side.
 
-He works as a fractional Chief Content Officer and executive producer for brand teams carrying a content mandate without the senior hire. Specialties include branded entertainment, branded series and documentary, podcasts, animation, and branded microdramas (serialized short-form narrative for mobile platforms).
+He works as a fractional CMO and executive producer for consumer brands that need branded content and distribution systems, without a full-time marketing hire. Specialties include branded entertainment, branded series and documentary, podcasts, animation, and branded microdramas (serialized short-form narrative for mobile platforms).
 
 ## Services
 
 - [Home](https://jeffhallstead.com/): Overview of the offer: connect what people watch with what they buy, and build an audience the brand owns.
-- [Services / Content Studio](https://jeffhallstead.com/content-studio): Fractional content leadership for brand and marketing teams: original programming, distribution, and measurement.
+- [Services / Content Studio](https://jeffhallstead.com/content-studio): Fractional CMO engagements for brand and marketing teams: original programming, distribution, and measurement.
 - [Productions](https://jeffhallstead.com/productions): Executive producer work across documentary, branded series, podcasts, animation, and short-form narrative, from concept and financing to premiere.
 - [Branded Microdramas](https://jeffhallstead.com/microdramas): Original serialized short-form narrative developed for brand partners, with a former Guiding Light story editor.
 - [Contact](https://jeffhallstead.com/contact): Book a 45-minute strategy conversation about whether branded entertainment is the right move.
@@ -18,7 +18,7 @@ He works as a fractional Chief Content Officer and executive producer for brand 
 
 ## Guides
 
-- [Fractional CCO vs. Brand Agency](https://jeffhallstead.com/fractional-cco-vs-agency): How brand managers should choose between a fractional Chief Content Officer and a full agency engagement.
+- [Fractional CMO vs. Brand Agency](https://jeffhallstead.com/fractional-cmo-vs-agency): How brand managers should choose between a fractional CMO and a full agency engagement.
 
 ## Case studies
 
@@ -46,6 +46,18 @@ He works as a fractional Chief Content Officer and executive producer for brand 
 - [Audience Blueprint, Part 3: A 90-Day Plan to Build an Owned Audience for Your Brand](https://jeffhallstead.com/show/audience-blueprint-part-3-90-day-publisher-blueprint)
 - [Audience Blueprint, Part 4: How to Run an In-House Content Studio That Compounds](https://jeffhallstead.com/show/audience-blueprint-part-4-in-house-media-engine)
 
+## What he's built
+
+Jeff runs Momentive Ventures solo, as a working media brand, on the same systems he builds for clients.
+
+- [Publisher Test](https://blueprint.jeffhallstead.com/test): Free assessment, about 12 minutes. Scores a publishing operation on a weighted 0–100 Publisher Index across six dimensions and assigns one of six Publisher Patterns. The Publisher Blueprint is the plan that follows. A 90-day advisory engagement is a separate next step.
+- [Activation Index](https://activation-index.jeffhallstead.com): Searchable database of 250+ brand entertainment activations across 20 categories and nine format families.
+- [The Branded Entertainment Brief](https://brandedentertainmentbrief.com): Weekly newsletter on the business of branded entertainment. Jeff edits and publishes each issue.
+- Brief Engine: makes the weekly 15-second Branded Entertainment Brief Shorts from Activation Index records. Jeff reviews the wording and the facts, renders the files, and uploads them. It does not post or schedule.
+- Previously On Engine: graphics and edit for the monthly Previously On show, built from the recording's transcript, plus the weekly on-camera Shorts. Jeff posts the videos.
+- Brought To You By Engine: Vox-style Shorts on the history of branded entertainment, narrated in Jeff's own voice, drawn in code from archive images, sound, and captions.
+- [YouTube channel](https://www.youtube.com/@PreviouslyOnShow): Previously On, the Brief Shorts, and Brought To You By.
+
 ## Optional
 
-- [Publisher Blueprint](https://blueprint.jeffhallstead.com/): Free assessment of how ready a brand is to publish like a media company.
+- [Publisher Blueprint](https://blueprint.jeffhallstead.com/): Home for the Publisher Test. The free test is at https://blueprint.jeffhallstead.com/test and is separate from the paid 90-day engagement.

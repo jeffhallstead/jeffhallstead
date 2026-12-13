@@ -305,10 +305,16 @@ footer { background:var(--bg-deep); border-top:1px solid var(--border-subtle); p
 
 /* ── NAV: keep one line on narrow laptops ─── */
 .wordmark, .nav-links a, .nav-dropdown-toggle { white-space: nowrap; }
-@media (min-width: 961px) and (max-width: 1180px) {
-  nav { padding-left: 32px; padding-right: 32px; }
-  .nav-links { gap: 14px; }
+@media (min-width: 961px) and (max-width: 1100px) {
+  nav { padding-left: 16px; padding-right: 16px; }
+  .nav-links { gap: 10px; }
   .nav-links a, .nav-dropdown-toggle { font-size: 12px; }
+  .nav-links a.nav-quiz { padding: 5px 8px; }
+}
+@media (min-width: 1101px) and (max-width: 1420px) {
+  nav { padding-left: 28px; padding-right: 28px; }
+  .nav-links { gap: 16px; }
+  .nav-links a, .nav-dropdown-toggle { font-size: 12.5px; }
   .nav-links a.nav-quiz { padding: 5px 10px; }
 }
 
@@ -370,6 +376,7 @@ footer { background:var(--bg-deep); border-top:1px solid var(--border-subtle); p
     <a href="/productions">Productions</a>
     <a href="/newsletter">Newsletter</a>
     <a href="/show">Video</a>
+    <a href="/#built">Built</a>
   <div class="nav-dropdown">
     <button class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Case Studies <span class="nav-dropdown-chevron" aria-hidden="true"></span></button>
     <div class="nav-dropdown-menu">
@@ -430,7 +437,7 @@ footer { background:var(--bg-deep); border-top:1px solid var(--border-subtle); p
       <div>
         <h2>What a case file is</h2>
         <p class="body-text">Each Brand Use Case is a 15-second Short about one brand&rsquo;s entertainment move: what they did, the numbers behind it and why it matters for the business. There&rsquo;s no host and no filming. Each one is a set of motion cards with a brand image, a few lines of text and music.</p>
-        <p class="body-text">I make them with Dossier to Spotlight, a small app I built that turns each story in a week&rsquo;s issue of my newsletter into a finished video, plus its title, description and caption. You don&rsquo;t need the app to follow this guide. Everything it does is written out below, including the exact writing rules it runs on.</p>
+        <p class="body-text">I make them with the Brief Engine, a small studio I built that turns each story in a week&rsquo;s issue of my newsletter into a finished video, plus its title, description and caption. You don&rsquo;t need the engine to follow this guide. Everything it does is written out below, including the exact writing rules it runs on.</p>
         <p class="body-text">Here are three recent ones:</p>
         <div class="shorts-row">
           <a href="https://www.youtube.com/watch?v=AMVpOxVxn90" target="_blank" rel="noopener"><img src="/assets/thumbnails/AMVpOxVxn90.jpg" alt="Cover of the Short on CeraVe and Dune" loading="lazy"><h3>CeraVe Became the Official Moisturizer of Arrakis</h3></a>
@@ -503,7 +510,7 @@ Brand image: [link to an image you can use]</code></pre>
             </tbody>
           </table>
         </div>
-        <p class="body-text" style="margin-top:20px">The hook does most of the work. It leads with the tension, never the campaign name. &ldquo;7 episodes. 60 seconds each. Shot inside a 7-Eleven.&rdquo; beats &ldquo;7-Eleven: A Convenient Love&rdquo; every time. This is the brief my app gives its AI for every story, and it works as well pasted into any assistant:</p>
+        <p class="body-text" style="margin-top:20px">The hook does most of the work. It leads with the tension, never the campaign name. &ldquo;7 episodes. 60 seconds each. Shot inside a 7-Eleven.&rdquo; beats &ldquo;7-Eleven: A Convenient Love&rdquo; every time. This is the brief the Brief Engine gives its AI for every story, and it works as well pasted into any assistant:</p>
         <div class="prompt-block">
           <div class="prompt-head"><span>Prompt · Case-file Short</span><button class="copy-btn" type="button">copy</button></div>
 <pre><code>You write a 15-second social video about one brand case study, in four
@@ -732,8 +739,9 @@ Video hook / reveal / takeaway: [paste]</code></pre>
   <div class="footer-more" role="navigation" aria-label="More from Jeff Hallstead">
     <span class="footer-more-label">More</span>
     <a href="/show">Previously On (Show)</a>
+    <a href="/#built">What I&rsquo;ve built</a>
     <a href="/microdramas">Branded Microdramas</a>
-    <a href="/fractional-cco-vs-agency">Fractional CCO vs. Agency</a>
+    <a href="/fractional-cmo-vs-agency">Fractional CMO vs. Agency</a>
     <a href="/case-study-plf">Pour Les Femmes</a>
     <a href="/case-study-sae">SustainAble Exchange</a>
     <a href="/case-study-founders-ceiling-quiz">Founder&rsquo;s Ceiling Quiz</a>

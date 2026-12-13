@@ -1,15 +1,14 @@
 <!DOCTYPE html>
 <!--
   Social share card for jeffhallstead.com.
-  Regenerate at 1200×630 CSS pixels, deviceScaleFactor 2 (output 2400×1260):
+  Render at exactly 1200×627 CSS pixels, deviceScaleFactor 1, then export
+  a baseline sRGB JPEG at quality 95 with 4:4:4 chroma (Pillow subsampling=0)
+  to og-card-2026-12b.jpg. LinkedIn's recommended size is 1200×627, so the
+  file should not be a 2× PNG that LinkedIn has to downscale.
 
-    google-chrome --headless=new --disable-gpu --screenshot=../og-card-2026-12.png \
-      --window-size=1200,630 --force-device-scale-factor=2 \
-      --virtual-time-budget=4000 card.html
-
-  Headline face is Gelasio (SIL OFL), the Georgia-metric serif that matches the
-  site stack: Georgia, Times New Roman, serif. Italic is the same family at
-  weight 400, the grey used on the homepage italic.
+  Headline face is Gelasio (SIL OFL), the Georgia-metric serif that matches
+  the site stack: Georgia, Times New Roman, serif. The second line is
+  Gelasio Bold Italic.
 -->
 <html lang="en">
 <head>
@@ -49,7 +48,7 @@
 
 html, body {
   width: 1200px;
-  height: 630px;
+  height: 627px;
   overflow: hidden;
   background: #0c0b0a;
   color: #fff;
@@ -60,18 +59,7 @@ html, body {
   position: absolute;
   inset: 0;
   width: 1200px;
-  height: 630px;
-  pointer-events: none;
-}
-
-.v-line {
-  position: absolute;
-  right: 148px;
-  top: 72px;
-  bottom: 72px;
-  width: 1px;
-  background: linear-gradient(to bottom, transparent, #e65648 28%, #e65648 72%, transparent);
-  opacity: 0.35;
+  height: 627px;
   pointer-events: none;
 }
 
@@ -79,7 +67,7 @@ html, body {
   position: relative;
   z-index: 1;
   height: 100%;
-  padding: 80px 88px 76px 80px;
+  padding: 80px 80px 72px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -98,60 +86,53 @@ h1 {
 
 h1 em {
   display: block;
-  margin-top: 14px;
+  margin-top: 12px;
   font-style: italic;
-  font-weight: 400;
-  color: rgba(255, 255, 255, 0.75);
+  font-weight: 700;
+  color: #f2f0ee;
 }
 
 .foot {
   font-family: Helvetica, "Helvetica Neue", Arial, sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  letter-spacing: 0.14em;
+  font-weight: 500;
+  font-size: 24px;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.55);
+  color: #e6e4e1;
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 22px;
+  gap: 8px 28px;
   align-items: baseline;
-  max-width: 980px;
+  max-width: 1040px;
 }
 
-.foot .name { color: rgba(255, 255, 255, 0.82); }
-.foot .role { color: #e65648; }
+.foot .name { color: #ffffff; }
 </style>
 </head>
 <body>
-<svg class="art" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <g stroke="#e65648" stroke-width="0.7" fill="none" opacity="0.55">
-    <line x1="860" y1="70" x2="1020" y2="150"/>
-    <line x1="1020" y1="150" x2="1140" y2="96"/>
-    <line x1="1140" y1="96" x2="1168" y2="190"/>
-    <line x1="940" y1="250" x2="1100" y2="210"/>
-    <line x1="1100" y1="210" x2="1160" y2="300"/>
-    <line x1="900" y1="390" x2="1060" y2="360"/>
-    <line x1="1060" y1="360" x2="1150" y2="440"/>
+<svg class="art" viewBox="0 0 1200 627" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <g stroke="#e65648" stroke-width="0.6" fill="none" opacity="0.28">
+    <line x1="1088" y1="58" x2="1160" y2="112"/>
+    <line x1="1160" y1="112" x2="1178" y2="70"/>
+    <line x1="1104" y1="196" x2="1172" y2="164"/>
+    <line x1="1172" y1="164" x2="1184" y2="236"/>
+    <line x1="1112" y1="332" x2="1176" y2="392"/>
   </g>
-  <g fill="#e65648" opacity="0.7">
-    <circle cx="860" cy="70" r="2.2"/>
-    <circle cx="1020" cy="150" r="2.6"/>
-    <circle cx="1140" cy="96" r="2"/>
-    <circle cx="1168" cy="190" r="1.6"/>
-    <circle cx="940" cy="250" r="2"/>
-    <circle cx="1100" cy="210" r="2.4"/>
-    <circle cx="1160" cy="300" r="1.6"/>
-    <circle cx="900" cy="390" r="2"/>
-    <circle cx="1060" cy="360" r="2.2"/>
-    <circle cx="1150" cy="440" r="1.8"/>
+  <g fill="#e65648" opacity="0.32">
+    <circle cx="1088" cy="58" r="1.5"/>
+    <circle cx="1160" cy="112" r="1.6"/>
+    <circle cx="1178" cy="70" r="1.3"/>
+    <circle cx="1104" cy="196" r="1.4"/>
+    <circle cx="1172" cy="164" r="1.5"/>
+    <circle cx="1184" cy="236" r="1.2"/>
+    <circle cx="1112" cy="332" r="1.4"/>
+    <circle cx="1176" cy="392" r="1.3"/>
   </g>
 </svg>
-<div class="v-line" aria-hidden="true"></div>
 <div class="safe">
   <h1>Your Brand Doesn't Need to Run More Ads.<em>It Needs an Audience It Owns.</em></h1>
   <p class="foot">
     <span class="name">Jeff Hallstead</span>
-    <span class="role">Fractional CMO for Consumer Brands</span>
     <span>jeffhallstead.com</span>
   </p>
 </div>

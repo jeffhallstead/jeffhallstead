@@ -51,7 +51,15 @@ He works as a fractional CMO and executive producer for consumer brands that nee
 Jeff runs Momentive Ventures solo, as a working media brand, on the same systems he builds for clients.
 
 - [Publisher Test](https://blueprint.jeffhallstead.com/test): Free assessment, about 12 minutes. Scores a publishing operation on a weighted 0–100 Publisher Index across six dimensions and assigns one of six Publisher Patterns. The Publisher Blueprint is the plan that follows. A 90-day advisory engagement is a separate next step.
-- [Activation Index](https://activation-index.jeffhallstead.com): Searchable database of 250+ brand entertainment activations across 20 categories and nine format families.
+- [Activation Index](https://jeffhallstead.com/activation-index): Overview of 253 sourced branded entertainment activations (October 2024 to December 2026) by category and format family, with who reported each result. Full records are free to Branded Entertainment Brief subscribers.
+- [Activation Index: Beauty and personal care](https://jeffhallstead.com/activation-index/beauty): What beauty and personal care brands built in entertainment (47 activations), five examples and who reported each result.
+- [Activation Index: Apparel and footwear](https://jeffhallstead.com/activation-index/apparel): What apparel and footwear brands built in entertainment (46 activations), five examples and who reported each result.
+- [Activation Index: Beverage, alcohol and non-alcoholic](https://jeffhallstead.com/activation-index/beverage): What beverage brands built in entertainment (26 activations), five examples and who reported each result.
+- [Activation Index: Travel and hospitality](https://jeffhallstead.com/activation-index/travel): What travel and hospitality brands built in entertainment (25 activations), five examples and who reported each result.
+- [Activation Index: Food](https://jeffhallstead.com/activation-index/food): What food brands built in entertainment (23 activations), five examples and who reported each result.
+- [Activation Index: Restaurants and QSR](https://jeffhallstead.com/activation-index/restaurants): What restaurant and quick-service brands built in entertainment (12 activations), five examples and who reported each result.
+- [Activation Index: Technology and software](https://jeffhallstead.com/activation-index/technology): What technology and software brands built in entertainment (10 activations), five examples and who reported each result.
+- [Activation Index: Wellness and supplements](https://jeffhallstead.com/activation-index/wellness): What wellness and supplement brands built in entertainment (10 activations), five examples and who reported each result.
 - [The Branded Entertainment Brief](https://brandedentertainmentbrief.com): Weekly newsletter on the business of branded entertainment. Jeff edits and publishes each issue.
 - Brief Engine: makes the weekly 15-second Branded Entertainment Brief Shorts from Activation Index records. Jeff reviews the wording and the facts, renders the files, and uploads them. It does not post or schedule.
 - Previously On Engine: graphics and edit for the monthly Previously On show, built from the recording's transcript, plus the weekly on-camera Shorts. Jeff posts the videos.

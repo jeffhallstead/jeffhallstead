@@ -675,6 +675,21 @@ footer {
 }
 
 /* ── WHAT I'VE BUILT ──────────────────────── */
+#start { scroll-margin-top: 80px; }
+#start .start-lead { margin-top: 28px; max-width: 640px; font-size: 17px; line-height: 1.7; }
+#start .start-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 40px 64px;
+  max-width: 960px; margin-top: 52px;
+}
+#start .start-item { border-top: 1px solid var(--border-subtle); padding-top: 24px; }
+#start .start-item h3 { color: var(--text-primary); }
+#start .start-item p { margin-top: 12px; }
+#start .start-close { margin-top: 48px; max-width: 640px; }
+#start .text-link { display: inline-block; margin-top: 20px; }
+#built { border-top: 1px solid var(--border-subtle); }
+@media (max-width: 720px) {
+  #start .start-grid { grid-template-columns: 1fr; gap: 32px; }
+}
 #built { scroll-margin-top: 80px; }
 #built .built-lead { margin-top: 28px; max-width: 640px; font-size: 17px; line-height: 1.7; }
 #built .built-grid {
@@ -1022,10 +1037,10 @@ footer {
     <div class="result-card fade-up">
       <div class="result-metric">4x</div>
       <div class="result-metric-label">DTC revenue growth, year one</div>
-      <h3>Pour Les Femmes — original content that sold product.</h3>
+      <h3>Pour Les Femmes: a direct business built around its own audience.</h3>
       <p>A wholesale brand in Saks, Neiman Marcus, and Harrods, with no direct relationship to its own customers. Jeff built the direct-to-consumer business end to end — ecommerce, marketing, and content.</p>
       <p>That included <em>Pillow Talk</em>, an original series hosted by co-founder Robin Wright with Jamie Lee Curtis, Chelsea Handler, and Amber Valletta, distributed across YouTube, Roku, Vimeo, Spotify, Apple Podcasts, and iHeart Radio. An NBCUniversal partnership put the brand on Shoppable TV.</p>
-      <p class="result-kicker">The content built the audience. The audience bought.</p>
+      <p class="result-kicker">The series ran alongside a new store, paid media, email and SMS, all working from the same customer data. Together they grew direct revenue 4x in the first year.</p>
       <div class="result-stats">
         <div class="result-stat">
           <span class="result-stat-num">+20%</span>
@@ -1037,7 +1052,7 @@ footer {
         </div>
         <div class="result-stat">
           <span class="result-stat-num">250K+</span>
-          <span class="result-stat-label">Visits from one<br>brand campaign</span>
+          <span class="result-stat-label">Visits from a co-branded<br>campaign with Mastercard</span>
         </div>
       </div>
       <a href="/case-study-plf" class="text-link">Read the case study →</a>
@@ -1081,6 +1096,34 @@ footer {
       <span>YouTube</span>
     </div>
   </div>
+</section>
+
+<!-- ── WHERE TO START ──────────────────────── -->
+<section id="start" aria-labelledby="start-heading" data-screen-label="04b Where to Start">
+  <div class="eyebrow fade-up">Where to Start</div>
+  <hr class="rule fade-up">
+  <h2 id="start-heading" class="fade-up">Start With One Show.</h2>
+  <p class="start-lead fade-up">Becoming a media company sounds like a new department and a Hollywood budget. The first step is much smaller: one recurring format, made from stories your brand already has.</p>
+  <div class="start-grid fade-up">
+    <div class="start-item">
+      <h3>One format</h3>
+      <p>A named series with a structure your team can repeat.</p>
+    </div>
+    <div class="start-item">
+      <h3>Stories you already have</h3>
+      <p>Launches, customers, reviews, research, and a founder with a point of view.</p>
+    </div>
+    <div class="start-item">
+      <h3>One owner</h3>
+      <p>A person on your team, or Jeff until that person is in place.</p>
+    </div>
+    <div class="start-item">
+      <h3>A schedule you can keep</h3>
+      <p>Set the pace by what your team can sustain, then add to it.</p>
+    </div>
+  </div>
+  <p class="start-close fade-up">Jeff makes his own monthly show and weekly Shorts this way, from his desk.</p>
+  <a href="/resources/previously-on-playbook" class="text-link fade-up">See how the system works →</a>
 </section>
 
 <!-- ── WHAT I'VE BUILT ─────────────────────── -->
@@ -1139,7 +1182,7 @@ footer {
     <div class="panel">
       <div class="panel-top-rule"></div>
       <div class="panel-label">01 · Start a Conversation</div>
-      <p>Forty-five minutes on your business — where you are, what's blocking you, and whether there's an opportunity worth pursuing. No pitch.</p>
+      <p>Forty-five minutes on your business. You'll leave with a view on which of your stories could carry a recurring series, what's keeping your team from making it, and a realistic first step. If branded entertainment is the wrong move for you, Jeff will say so.</p>
       <div class="panel-number-bg">01</div>
     </div>
     <div class="panel">
@@ -1188,8 +1231,8 @@ footer {
 <section id="final-cta" data-screen-label="09 Final CTA">
   <div class="eyebrow fade-up">Next Step</div>
   <hr class="rule fade-up" style="margin:16px auto 32px">
-  <h2 class="fade-up" style="text-align:center;max-width:680px;margin:0 auto">Start Building an Audience You Own.</h2>
-  <p class="fade-up" style="margin:28px auto 0;text-align:center;max-width:520px">If you're a brand or marketing leader who knows paid media alone won't get you there, one 45-minute conversation will tell you whether branded entertainment is the right move — and what it would take to build it.</p>
+  <h2 class="fade-up" style="text-align:center;max-width:680px;margin:0 auto">Find Out What Your Brand Could Build.</h2>
+  <p class="fade-up" style="margin:28px auto 0;text-align:center;max-width:520px">Bring what you're already making and what you're spending to reach people. In 45 minutes, you'll know whether a show makes sense for your brand and where to start.</p>
   <div class="btn-group fade-up" style="justify-content:center;margin-top:52px;transition-delay:0.15s">
     <a href="/contact" class="btn">start a conversation</a>
     <a href="/case-study-plf" class="btn-ghost btn">read a case study →</a>

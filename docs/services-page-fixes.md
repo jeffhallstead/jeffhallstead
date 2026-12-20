@@ -1,6 +1,6 @@
 # Work order: services page fixes
 
-Status: Superseded (2026-12-20) by the enterprise repositioning on branch `enterprise-positioning`. Prices are now published ($15K Blueprint, $75K 90-Day Build, $15K/month retainer), the $3,500 credited Blueprint is gone, and Story 2 (duplicate eyebrow) shipped with it. Do not apply the find/replace blocks below. Story 4 (structured data) is still open.
+Status: Superseded (2026-12-20) by the enterprise repositioning on branch `enterprise-positioning`. Prices are now published ($15K Blueprint, $75K 90-Day Build, $15K/month retainer), the $3,500 credited Blueprint is gone, and Story 2 (duplicate eyebrow) shipped with it. Do not apply the find/replace blocks below. Story 4 (structured data) shipped separately as a Service block with the new prices.
 Shipped in: —
 Target file: `content-studio.html`
 Verified against: HEAD `b0380a6`. Re-checked at `301c7ca` — `content-studio.html` is byte-identical between the two, so every find string below still matches exactly once. Confirmed by exact-string count, not grep.

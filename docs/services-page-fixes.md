@@ -237,6 +237,8 @@ Then render the page and check the three cards side by side: each one opens with
 
 ## Out of scope, but found while checking
 
+**Done** (commit 96e7bec, "Make the site discoverable: fix sitemap, add robots.txt, set canonicals"). Verified 2026-12-20: all 35 served pages carry one extensionless canonical that matches their `og:url` and `sitemap.xml` entry. The note below is kept as the original finding.
+
 **Canonical tags are inconsistent, not absent.** Three of twelve root pages carry `<link rel="canonical">` — `fractional-cco-vs-agency.html`, `microdramas.html`, `productions.html` — and all three point at the extensionless URL. The other nine carry none, and their `og:url` uses the `.html` form while `sitemap.xml` declares the extensionless URL for every page. So on three quarters of the site, the sitemap and the social metadata disagree about the canonical address.
 
 The fix is a one-line addition per file plus an `og:url` correction on the same nine, following the pattern the three compliant pages already set. Separate, sitewide, and worth doing before the page gets real inbound traffic.

@@ -675,6 +675,21 @@ footer {
 }
 
 /* ── WHAT I'VE BUILT ──────────────────────── */
+#start { scroll-margin-top: 80px; }
+#start .start-lead { margin-top: 28px; max-width: 640px; font-size: 17px; line-height: 1.7; }
+#start .start-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 40px 64px;
+  max-width: 960px; margin-top: 52px;
+}
+#start .start-item { border-top: 1px solid var(--border-subtle); padding-top: 24px; }
+#start .start-item h3 { color: var(--text-primary); }
+#start .start-item p { margin-top: 12px; }
+#start .start-close { margin-top: 48px; max-width: 640px; }
+#start .text-link { display: inline-block; margin-top: 20px; }
+#built { border-top: 1px solid var(--border-subtle); }
+@media (max-width: 720px) {
+  #start .start-grid { grid-template-columns: 1fr; gap: 32px; }
+}
 #built { scroll-margin-top: 80px; }
 #built .built-lead { margin-top: 28px; max-width: 640px; font-size: 17px; line-height: 1.7; }
 #built .built-grid {
@@ -865,7 +880,7 @@ footer {
       "name": "What is a fractional CMO?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A fractional CMO is a chief marketing officer on a capped monthly retainer. For a consumer brand, that means senior leadership over the content and distribution system: the strategy, the platform and talent partnerships, and the measurement that proves the program is working. It is executive-level judgment without the cost of a full-time hire. Production is scoped separately, against what actually gets made."
+        "text": "A fractional CMO is a chief marketing officer on a monthly advisory retainer. For a consumer brand, that means senior leadership over the content and distribution system: the strategy, the platform and talent partnerships, and the measurement that proves the program is working. It is executive-level judgment without the cost of a full-time hire. Production is scoped separately, against what actually gets made."
       }
     },
     {
@@ -873,7 +888,7 @@ footer {
       "name": "Who does Jeff Hallstead work with?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Brand and marketing leaders at consumer brands that have outgrown paid media — typically companies large enough to invest in a content operation but without an in-house production or distribution function. Past work includes Pour Les Femmes, where he led the direct-to-consumer relaunch and grew DTC revenue 4x in year one while producing an original series distributed across six platforms."
+        "text": "Brand and marketing leaders at consumer brands that have outgrown paid media — typically companies large enough to invest in a content operation but without an in-house production or distribution function. Past work includes Pour Les Femmes, where he led the direct-to-consumer relaunch and grew DTC revenue 4x in year one, then produced an original series distributed across six platforms."
       }
     },
     {
@@ -1022,10 +1037,10 @@ footer {
     <div class="result-card fade-up">
       <div class="result-metric">4x</div>
       <div class="result-metric-label">DTC revenue growth, year one</div>
-      <h3>Pour Les Femmes — original content that sold product.</h3>
+      <h3>Pour Les Femmes: a direct business built around its own audience.</h3>
       <p>A wholesale brand in Saks, Neiman Marcus, and Harrods, with no direct relationship to its own customers. Jeff built the direct-to-consumer business end to end — ecommerce, marketing, and content.</p>
-      <p>That included <em>Pillow Talk</em>, an original series hosted by co-founder Robin Wright with Jamie Lee Curtis, Chelsea Handler, and Amber Valletta, distributed across YouTube, Roku, Vimeo, Spotify, Apple Podcasts, and iHeart Radio. An NBCUniversal partnership put the brand on Shoppable TV.</p>
-      <p class="result-kicker">The content built the audience. The audience bought.</p>
+      <p>Jeff then produced <em>Pillow Talk</em>, an original series hosted by co-founder Robin Wright with Jamie Lee Curtis, Chelsea Handler, and Amber Valletta, distributed across YouTube, Roku, Vimeo, Spotify, Apple Podcasts, and iHeart Radio. An NBCUniversal partnership put the brand on Shoppable TV.</p>
+      <p class="result-kicker">The direct business grew revenue 4x in its first year. The series came later, shaped by what its customer data showed about the audience.</p>
       <div class="result-stats">
         <div class="result-stat">
           <span class="result-stat-num">+20%</span>
@@ -1037,7 +1052,7 @@ footer {
         </div>
         <div class="result-stat">
           <span class="result-stat-num">250K+</span>
-          <span class="result-stat-label">Visits from one<br>brand campaign</span>
+          <span class="result-stat-label">Visits from a co-branded<br>campaign with Mastercard</span>
         </div>
       </div>
       <a href="/case-study-plf" class="text-link">Read the case study →</a>
@@ -1083,6 +1098,34 @@ footer {
   </div>
 </section>
 
+<!-- ── WHERE TO START ──────────────────────── -->
+<section id="start" aria-labelledby="start-heading" data-screen-label="04b Where to Start">
+  <div class="eyebrow fade-up">Where to Start</div>
+  <hr class="rule fade-up">
+  <h2 id="start-heading" class="fade-up">Start With One Show.</h2>
+  <p class="start-lead fade-up">Becoming a media company sounds like a new department and a Hollywood budget. The first step is much smaller: one recurring format, made from stories your brand already has.</p>
+  <div class="start-grid fade-up">
+    <div class="start-item">
+      <h3>One format</h3>
+      <p>A named series with a structure your team can repeat.</p>
+    </div>
+    <div class="start-item">
+      <h3>Stories you already have</h3>
+      <p>Launches, customers, reviews, research, and a founder with a point of view.</p>
+    </div>
+    <div class="start-item">
+      <h3>One owner</h3>
+      <p>A person on your team, or Jeff until that person is in place.</p>
+    </div>
+    <div class="start-item">
+      <h3>A schedule you can keep</h3>
+      <p>Set the pace by what your team can sustain, then add to it.</p>
+    </div>
+  </div>
+  <p class="start-close fade-up">Jeff makes his own monthly show and weekly Shorts this way, from his desk.</p>
+  <a href="/resources/previously-on-playbook" class="text-link fade-up">See how the system works →</a>
+</section>
+
 <!-- ── WHAT I'VE BUILT ─────────────────────── -->
 <section id="built" aria-labelledby="built-heading" data-screen-label="05 What I've built">
   <div class="eyebrow fade-up">What I've built</div>
@@ -1093,7 +1136,7 @@ footer {
     <article class="built-card fade-up">
       <div class="built-label">Free · about 12 minutes</div>
       <h3>Publisher Test</h3>
-      <p>I built the Publisher Test so brand, marketing, and content leaders can see their publishing operation and decide where to focus. The result is a Publisher Index, a weighted score from 0 to 100 across six dimensions, and one of six Publisher Patterns that names what is holding the operation back. Together they frame a Publisher Blueprint. The test is free. A 90-day advisory engagement is a separate next step, for brands that want help putting the plan in place.</p>
+      <p>I built the Publisher Test so brand, marketing, and content leaders can see their publishing operation and decide where to focus. The result is a Publisher Index, a weighted score from 0 to 100 across six dimensions, and one of six Publisher Patterns that names what is holding the operation back. The test is free. The Media Engine Blueprint, a paid three-week executive sprint, is the next step for brands that want the score turned into a commercial plan.</p>
       <a class="text-link" href="https://blueprint.jeffhallstead.com/test" target="_blank" rel="noopener">Take the Publisher Test →<span class="sr-only"> (opens in a new tab)</span></a>
     </article>
     <article class="built-card fade-up" style="transition-delay:0.05s">
@@ -1139,19 +1182,19 @@ footer {
     <div class="panel">
       <div class="panel-top-rule"></div>
       <div class="panel-label">01 · Start a Conversation</div>
-      <p>Forty-five minutes on your business — where you are, what's blocking you, and whether there's an opportunity worth pursuing. No pitch.</p>
+      <p>Forty-five minutes on your business. You'll leave with a view on which of your stories could carry a recurring series, what's keeping your team from making it, and a realistic first step. If branded entertainment is the wrong move for you, Jeff will say so.</p>
       <div class="panel-number-bg">01</div>
     </div>
     <div class="panel">
       <div class="panel-top-rule"></div>
-      <div class="panel-label">02 · Get Your Publisher Blueprint</div>
-      <p>An executive analysis of where your audience spends attention and which formats fit your brand — delivered as a sequenced 90-day roadmap with named owners, walked through live with your team.</p>
+      <div class="panel-label">02 · Architect the Media Engine Blueprint ($15,000)</div>
+      <p>A three-week executive sprint analyzing where your audience actually gives attention, which original formats fit your economics, and the highest-leverage gaps to close — delivered as a sequenced 90-day commercial roadmap with clear ownership and budget allocation.</p>
       <div class="panel-number-bg">02</div>
     </div>
     <div class="panel">
       <div class="panel-top-rule"></div>
-      <div class="panel-label">03 · Run the 90-Day Engagement</div>
-      <p>Jeff runs the Blueprint with your team over ninety days, building the operating model the shift requires — the programming, the distribution, and the measurement that proves it worked.</p>
+      <div class="panel-label">03 · Execute the 90-Day Operating System Build ($75,000)</div>
+      <p>Jeff steps in for ninety days to install the operating model with your team — greenlighting the flagship slate, launching owned distribution, and building the commercial measurement framework required to prove DTC and brand equity lift before your next budget cycle.</p>
       <div class="panel-number-bg">03</div>
     </div>
   </div>
@@ -1188,8 +1231,8 @@ footer {
 <section id="final-cta" data-screen-label="09 Final CTA">
   <div class="eyebrow fade-up">Next Step</div>
   <hr class="rule fade-up" style="margin:16px auto 32px">
-  <h2 class="fade-up" style="text-align:center;max-width:680px;margin:0 auto">Start Building an Audience You Own.</h2>
-  <p class="fade-up" style="margin:28px auto 0;text-align:center;max-width:520px">If you're a brand or marketing leader who knows paid media alone won't get you there, one 45-minute conversation will tell you whether branded entertainment is the right move — and what it would take to build it.</p>
+  <h2 class="fade-up" style="text-align:center;max-width:680px;margin:0 auto">Find Out What Your Brand Could Build.</h2>
+  <p class="fade-up" style="margin:28px auto 0;text-align:center;max-width:520px">Bring what you're already making and what you're spending to reach people. In 45 minutes, you'll know whether a show makes sense for your brand and where to start.</p>
   <div class="btn-group fade-up" style="justify-content:center;margin-top:52px;transition-delay:0.15s">
     <a href="/contact" class="btn">start a conversation</a>
     <a href="/case-study-plf" class="btn-ghost btn">read a case study →</a>

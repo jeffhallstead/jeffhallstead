@@ -678,7 +678,8 @@ footer {
 #watch { border-top: 1px solid var(--border-subtle); scroll-margin-top: 64px; }
 #watch .watch-wrap { max-width: 1040px; }
 #watch .watch-main { margin-top: 44px; }
-#watch .watch-main .yt-play { top: 82%; } /* clear of the name on the thumbnail */
+#watch .yt-play { top: 82%; } /* clear of the headline on each thumbnail */
+#watch .watch-films .yt-play { left: 55%; transform: translate(-50%, -50%) scale(0.7); }
 #watch .watch-films { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px; }
 #watch h3 {
   font-family: var(--font-display); font-weight: 700; font-size: 20px;
@@ -708,7 +709,7 @@ footer {
 @media (max-width: 720px) {
   #watch .watch-films { grid-template-columns: 1fr; gap: 36px; }
   #watch .watch-main { margin-top: 32px; }
-  #watch .watch-main .yt-play { transform: translate(-50%, -50%) scale(0.7); }
+  #watch .yt-play { transform: translate(-50%, -50%) scale(0.7); }
 }
 
 /* ── WHAT I'VE BUILT ──────────────────────── */
@@ -1022,14 +1023,13 @@ footer {
     <h2 id="watch-heading" class="fade-up">Hear It From Jeff First.</h2>
     <div class="yt watch-main fade-up" data-id="R7HPLtBKl7E"><a class="yt-link" href="https://www.youtube.com/watch?v=R7HPLtBKl7E" aria-label="Play: Meet Jeff Hallstead (37 seconds)"><img src="/assets/thumbnails/R7HPLtBKl7E.jpg" alt="" width="1280" height="720" decoding="async"><span class="yt-play" aria-hidden="true"></span><span class="yt-time">0:37</span></a></div>
     <div class="watch-films">
-      <!-- TODO before publishing: both films need their YouTube IDs. Copy the welcome video's .yt block above. -->
       <article class="fade-up">
-        <div class="yt"><img src="/assets/thumbnails/film-stop-renting-your-audience.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"><span class="yt-time">Link to come · 1:40</span></div>
-        <h3>Stop Renting Your Audience</h3>
+        <div class="yt" data-id="5JNfLJzma3w"><a class="yt-link" href="https://www.youtube.com/watch?v=5JNfLJzma3w" aria-label="Play: How to Build an Audience Your Brand Owns (1 minute 40 seconds)"><img src="/assets/thumbnails/5JNfLJzma3w.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span><span class="yt-time">1:40</span></a></div>
+        <h3>How to Build an Audience Your Brand Owns</h3>
         <p>A ninety-day plan for a brand that keeps paying more for the same reach, shown with a fictional skincare company.</p>
       </article>
       <article class="fade-up" style="transition-delay:0.08s">
-        <div class="yt"><img src="/assets/thumbnails/film-one-person-content-studio.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"><span class="yt-time">Link to come · 1:58</span></div>
+        <div class="yt" data-id="DeSal1kzNnQ"><a class="yt-link" href="https://www.youtube.com/watch?v=DeSal1kzNnQ" aria-label="Play: How One Person Runs a Content Studio (1 minute 58 seconds)"><img src="/assets/thumbnails/DeSal1kzNnQ.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span><span class="yt-time">1:58</span></a></div>
         <h3>How One Person Runs a Content Studio</h3>
         <p>One real story, from research to finished videos, and the system a brand's own team can learn to run.</p>
       </article>

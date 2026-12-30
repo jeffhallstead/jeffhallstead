@@ -675,17 +675,21 @@ footer {
 }
 
 /* ── WATCH (video facade, same pattern as /content-studio) ── */
-#watch { border-top: 1px solid var(--border-subtle); scroll-margin-top: 64px; }
-#watch .watch-wrap { max-width: 1040px; }
-#watch .watch-main { margin-top: 44px; }
-#watch .yt-play { top: 82%; } /* clear of the headline on each thumbnail */
-#watch .watch-films .yt-play { left: 55%; transform: translate(-50%, -50%) scale(0.7); }
-#watch .watch-films { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px; }
+#watch { border-top: 1px solid var(--border-subtle); scroll-margin-top: 64px; padding-top: 140px; padding-bottom: 160px; }
+#watch h2 { font-size: clamp(26px, 2.6vw, 36px); }
+/* Small players with generous space around them, on purpose */
+#watch .watch-wrap { max-width: 600px; }
+#watch .watch-main { margin-top: 48px; }
+#watch .watch-films { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; margin-top: 72px; }
+#watch .watch-films article:has(iframe) { grid-column: 1 / -1; } /* a film widens to the full column while it plays */
+#watch .yt-play { top: 82%; transform: translate(-50%, -50%) scale(0.62); } /* clear of the headline on each thumbnail */
+#watch .watch-films .yt-play { left: 56%; transform: translate(-50%, -50%) scale(0.46); }
+#watch .watch-films .yt-time { right: 6px; bottom: 6px; padding: 1px 5px; font-size: 10px; }
 #watch h3 {
-  font-family: var(--font-display); font-weight: 700; font-size: 20px;
-  line-height: 1.25; color: var(--text-primary); margin-top: 20px;
+  font-family: var(--font-display); font-weight: 700; font-size: 16px;
+  line-height: 1.35; color: var(--text-primary); margin-top: 18px;
 }
-#watch .watch-films p { margin-top: 10px; font-size: 15px; line-height: 1.7; }
+#watch .watch-films p { margin-top: 8px; font-size: 13px; line-height: 1.7; }
 .yt { position: relative; aspect-ratio: 16 / 9; background: #000; overflow: hidden; border: 1px solid var(--border-subtle); }
 .yt-link, .yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
 .yt img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity 0.2s; }
@@ -706,10 +710,11 @@ footer {
   position: absolute; right: 8px; bottom: 8px; padding: 2px 6px;
   font-family: var(--font-ui); font-size: 11px; color: #fff; background: rgba(0,0,0,0.75); border-radius: 2px;
 }
-@media (max-width: 720px) {
-  #watch .watch-films { grid-template-columns: 1fr; gap: 36px; }
+@media (max-width: 600px) {
+  #watch { padding-top: 88px; padding-bottom: 96px; }
   #watch .watch-main { margin-top: 32px; }
-  #watch .yt-play { transform: translate(-50%, -50%) scale(0.7); }
+  #watch .watch-films { grid-template-columns: 1fr; gap: 48px; margin-top: 56px; }
+  #watch .watch-films .yt:not(:has(iframe)) { max-width: 248px; }
 }
 
 /* ── WHAT I'VE BUILT ──────────────────────── */

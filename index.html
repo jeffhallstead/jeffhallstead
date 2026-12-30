@@ -678,7 +678,9 @@ footer {
 #watch { border-top: 1px solid var(--border-subtle); scroll-margin-top: 64px; padding-top: 140px; padding-bottom: 160px; }
 #watch h2 { font-size: clamp(26px, 2.6vw, 36px); }
 /* Small players with generous space around them, on purpose */
-#watch .watch-wrap { max-width: 600px; }
+#watch .watch-wrap { max-width: 600px; margin: 0 auto; }
+#watch .eyebrow, #watch h2 { text-align: center; }
+#watch hr.rule { margin-left: auto; margin-right: auto; }
 #watch .watch-main { margin-top: 48px; }
 #watch .watch-films { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; margin-top: 72px; }
 #watch .watch-films article:has(iframe) { grid-column: 1 / -1; } /* a film widens to the full column while it plays */

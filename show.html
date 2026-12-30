@@ -1338,6 +1338,12 @@ footer {
   color: var(--text-tertiary); min-width: 40px; padding-top: 2px;
 }
 
+.films-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 32px; margin-top: 48px; }
+.films-grid article:has(iframe) { grid-column: 1 / -1; width: 100%; max-width: 720px; } /* a film widens while it plays */
+.films-grid h3 { font-size: 17px; margin-top: 18px; }
+.films-grid p { font-size: 14px; margin-top: 8px; }
+.films-grid .yt-play { left: 56%; top: 80%; transform: translate(-50%, -50%) scale(0.55); } /* clear of the headline on each thumbnail */
+@media (max-width: 800px) { .films-grid { grid-template-columns: 1fr; max-width: 420px; } }
 .series-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 32px; margin-top: 48px; }
 .series-copy { padding-top: 20px; }
 .series-cta {
@@ -1551,6 +1557,34 @@ h1 .h1-sub {
       </article>
     </div>
     <p style="margin-top:32px"><a href="https://www.youtube.com/playlist?list=PLDxM_FHnxt0w" class="text-link" target="_blank" rel="noopener">See the playlist on YouTube →<span class="sr-only"> (opens in a new tab)</span></a></p>
+  </div>
+</section>
+
+<!-- FILMS -->
+<section class="show-section" id="films">
+  <div class="show-inner">
+    <div class="eyebrow fade-up">Films · Under Two Minutes</div>
+    <hr class="rule fade-up">
+    <h2 class="fade-up">Three Short Films on Building an Audience</h2>
+    <p class="section-intro fade-up" style="transition-delay:0.1s">Each film works through one problem with a clear example, from choosing creators to running a studio.</p>
+    <div class="films-grid">
+      <article class="series-card fade-up">
+        <div class="yt" data-id="WeZ69v8-3Cs"><a class="yt-link" href="https://www.youtube.com/watch?v=WeZ69v8-3Cs" aria-label="Play: How to Work With Creators in 2027"><img src="/assets/thumbnails/WeZ69v8-3Cs.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span><span class="yt-time">1:30</span></a></div>
+        <h3>How to Work With Creators in 2027</h3>
+        <p>Why the best creator for your brand may already be a customer, and how to commission a season instead of a single post.</p>
+        <a href="https://www.brandedentertainmentbrief.com/p/creator-marketing-2027" class="text-link brief-link" target="_blank" rel="noopener">Read it in the Brief →<span class="sr-only"> (opens in a new tab)</span></a>
+      </article>
+      <article class="series-card fade-up">
+        <div class="yt" data-id="5JNfLJzma3w"><a class="yt-link" href="https://www.youtube.com/watch?v=5JNfLJzma3w" aria-label="Play: How to Build an Audience Your Brand Owns"><img src="/assets/thumbnails/5JNfLJzma3w.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span><span class="yt-time">1:40</span></a></div>
+        <h3>How to Build an Audience Your Brand Owns</h3>
+        <p>A ninety-day plan for a brand that keeps paying more for the same reach, shown with a fictional skincare company.</p>
+      </article>
+      <article class="series-card fade-up">
+        <div class="yt" data-id="DeSal1kzNnQ"><a class="yt-link" href="https://www.youtube.com/watch?v=DeSal1kzNnQ" aria-label="Play: How One Person Runs a Content Studio"><img src="/assets/thumbnails/DeSal1kzNnQ.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span><span class="yt-time">1:58</span></a></div>
+        <h3>How One Person Runs a Content Studio</h3>
+        <p>One real story, from research to finished videos, and the system a brand’s own team can learn to run.</p>
+      </article>
+    </div>
   </div>
 </section>
 

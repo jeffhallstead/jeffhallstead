@@ -40,6 +40,10 @@
 /conta                                /contact          301
 /page/*                               /                 301
 
+# Old About page address.
+/about-jeff-hallstead                 /about            301
+/about-jeff-hallstead/                /about            301
+
 # Old comparison-page URLs. The page now lives at /fractional-cmo-vs-agency.
 /fractional-cco-vs-agency             /fractional-cmo-vs-agency  301
 /fractional-cco-vs-agency.html        /fractional-cmo-vs-agency  301
